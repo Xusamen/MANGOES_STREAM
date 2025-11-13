@@ -1,0 +1,7 @@
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #facc15;
+  border-radius: 10px;
+}

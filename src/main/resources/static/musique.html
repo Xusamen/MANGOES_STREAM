@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mangoes Stream - Musique</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/musique.css">
+</head>
+<body class="bg-gray-950 text-white flex flex-col min-h-screen">
+
+  <!-- HEADER -->
+  <header class="bg-gray-900 p-4 flex justify-between items-center shadow-md">
+    <h1 class="text-xl font-bold text-yellow-400">🎧 MANGOES STREAM</h1>
+    <input id="searchInput" type="text" placeholder="Rechercher une musique..."
+           class="bg-gray-800 text-sm px-4 py-2 rounded w-1/3 focus:outline-none focus:ring focus:ring-yellow-400">
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="flex-1 p-6 overflow-y-auto">
+    <h2 class="text-lg font-semibold mb-4">🎵 Résultats de recherche</h2>
+
+    <!-- Zone d’affichage des musiques -->
+    <div id="musicList" class="grid grid-cols-5 gap-4">
+      <!-- Musiques chargées via JS -->
+    </div>
+  </main>
+
+  <!-- LECTEUR FIXE EN BAS -->
+  <footer class="bg-gray-900 p-4 flex justify-between items-center fixed bottom-0 left-0 right-0">
+    <div>
+      <p class="text-sm">Lecture en cours : <span id="currentSong">Aucune</span></p>
+    </div>
+    <audio id="player" controls class="w-1/2"></audio>
+  </footer>
+
+  <script src="js/musique.js"></script>
+</body>
+</html>
